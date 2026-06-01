@@ -1,0 +1,10 @@
+Proyecto,Nombre Dataset,Nombre Tabla,Nombre campo,Data type,Metrica,Comentarios,Área ,Definición  
+Proyecto al que pertenece,Nombre funcional del dataset,Nombre de tabla funcional. Validar previamente si existe una tabla con un nombre similar,"Nombre funcional del campo. Validar previamente si existe un concepto similar
+","Tipo de dato del campo
+(Decimal, integer, string, datetime, TimeStamp",,,Área/s a la que aplica,"Definición a validar con Negocio de cada concepto.
+Validar previamente si existe un concepto similar"
+Dev_data_lake,BI_ dev,fact_ventas,id_cliente,STRING,PK ,,,
+Dev_data_lake,BI_ dev,fact_ventas,id_venta,STRING,FK ,Unico por venta,,
+Dev_data_lake,BI_ dev,fact_ventas,id_tienda,INT64,FK ,,,
+Dev_data_lake,BI_ dev,fact_ventas,item_value,FLOAT64,Suma,,,
+Dev_data_lake,BI_ dev,fact_ventas,purchase_value,FLOAT64,Suma,,,

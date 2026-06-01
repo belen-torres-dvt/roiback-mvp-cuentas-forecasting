@@ -1,0 +1,11 @@
+Proyecto,Nombre Dataset,Nombre tabla,Nombre campo,Data type,Comentario,Atributos analizables,Área ,Definición  
+Proyecto al que pertenece,Nombre funcional del dataset,Nombre de tabla funcional. Validar previamente si existe una tabla con un nombre similar,"Nombre funcional del campo. Validar previamente si existe un concepto similar
+","Tipo de dato del campo
+(Decimal, integer, string, datetime, TimeStamp",,,Área/s a la que aplica,"Definición a validar con Negocio de cada concepto.
+Validar previamente si existe un concepto similar"
+Dev_data_lake,BI_ dev,dim_cliente,id_cliente_sk,STRING,Surrogate Key,Un cliente único,,
+Dev_data_lake,BI_ dev,dim_cliente,id_cliente_origen,INT64,ID Operacional,Un cliente único,,
+Dev_data_lake,BI_ dev,dim_cliente,nombre_completo,STRING,Atributo,Un cliente único,,
+Dev_data_lake,BI_ dev,dim_cliente,nif_nie,STRING,Atributo,Un cliente único,,
+Dev_data_lake,BI_ dev,dim_cliente,provincia_residencia,STRING,Atributo,Un cliente único,,
+Dev_data_lake,BI_ dev,dim_cliente,segmento_riesgo,STRING,Atributo,Un cliente único,,
